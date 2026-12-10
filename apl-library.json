@@ -3,7 +3,7 @@
  "package": "iceoryx2",
  "version": "1.0.0",
  "title": "مكتبة iceoryx2 للغة APL",
- "description": "مكتبة iceoryx2 للغة APL. كلمات عربية للغة APL تلف حزمة iceoryx2.",
+ "description": "اتصال بين العمليات بدون نسخ أو أقفال بأسماء عربية: لوحة القيم المشتركة وتحديثها.",
  "entry": "iceoryx2_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
